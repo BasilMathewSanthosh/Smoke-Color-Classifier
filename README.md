@@ -4,7 +4,7 @@ An intelligent Deep Learning (CNN) vision system designed to classify smoke colo
 
 ---
 
-## 📌 Features
+##  Features
 
 - **Multi-Class Smoke Color Classification**: Detects 5 smoke color categories: `white`, `black`, `red`, `blue`, and `green`.
 - **Chemical Threat Assessment**: Instant lookup matrix for chemical composition, danger level (0–4), description, and safety action.
@@ -17,7 +17,7 @@ An intelligent Deep Learning (CNN) vision system designed to classify smoke colo
 
 ---
 
-## 📁 Repository Structure
+##  Repository Structure
 
 ```
 ISE/
@@ -79,7 +79,7 @@ Follow the on-screen prompts to input image paths and display hazard analysis.
 
 ---
 
-## 📊 Sample Output Format
+##  Sample Output Format
 
 ```text
 ============================================================
@@ -96,7 +96,7 @@ Follow the on-screen prompts to input image paths and display hazard analysis.
 
 ---
 
-## 🧠 Model Architecture
+##  Model Architecture
 
 The model utilizes a custom Convolutional Neural Network (CNN):
 - **Convolutional Layers**: 3 Blocks of `Conv2D` (32, 64, 128 filters) with ReLU activations.
