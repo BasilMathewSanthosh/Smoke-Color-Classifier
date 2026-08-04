@@ -1,9 +1,5 @@
 #  Smoke Color Detection & Chemical Threat Analysis System
 
-[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
-[![TensorFlow](https://img.shields.io/badge/TensorFlow-2.10%2B-orange.svg)](https://www.tensorflow.org/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
 An intelligent Deep Learning (CNN) vision system designed to classify smoke colors from images and immediately map them to potential chemical composition, hazard danger levels, health risks, and recommended emergency response protocols.
 
 ---
