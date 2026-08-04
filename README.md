@@ -18,15 +18,6 @@ An intelligent Deep Learning (CNN) vision system designed to classify smoke colo
 
 ---
 
-## 🧪 Chemical Hazard Threat Index
-
-| Color Code | Smoke Color | Danger Level | Status | Associated Chemical / Source | Recommended Emergency Action |
-| :---: | :--- | :---: | :--- | :--- | :--- |
-| 🤍 | **White** | `0 / 4` | **Safe** | Water vapor / Steam | Normal operation – No action required. |
-| ⚫ | **Black** | `3 / 4` | **Dangerous** | Carbon particles / Incomplete combustion | Investigate combustion process & check fire hazards. |
-| 🔵 | **Blue** | `3 / 4` | **Dangerous** | Copper compounds / Methane combustion | Check ventilation systems & monitor air quality. |
-| 🔴 | **Red** | `4 / 4` | **Extremely Dangerous** | Nitrogen dioxide ($NO_2$) / Iron oxide | **IMMEDIATE EVACUATION** – Activate emergency protocols. |
-| 🟢 | **Green** | `4 / 4` | **Extremely Dangerous** | Chlorine compounds / Copper chloride | **EMERGENCY EVACUATION** – Contact Hazmat team immediately. |
 
 ---
 
@@ -44,31 +35,8 @@ ISE/
 
 ---
 
-## ⚙️ Installation & Setup
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/your-username/smoke-color-detection.git
-   cd smoke-color-detection
-   ```
-
-2. **Create and activate a virtual environment**:
-   ```bash
-   python -m venv venv
-   # On Windows:
-   venv\Scripts\activate
-   # On macOS/Linux:
-   source venv/bin/activate
-   ```
-
-3. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
----
-
-## 🚀 Usage
+##  Usage
 
 ### 1. Training the Model
 
@@ -123,8 +91,6 @@ Follow the on-screen prompts to input image paths and display hazard analysis.
 🟢 Detected Color: GREEN
 🎯 Confidence: 100.00% (High)
 📊 Reliability: ✅ Reliable
-🧪 Chemical: Chlorine compounds / Copper chloride
-⚠️ Danger Level: 4/4 (Extremely Dangerous)
 📃 Description: Highly toxic chlorine gases, immediate health threat
 💀 Health Risk: Severe lung damage, chemical burns, death risk
 🚨 Action: EMERGENCY EVACUATION - Contact hazmat team immediately
@@ -145,7 +111,7 @@ The model utilizes a custom Convolutional Neural Network (CNN):
 
 ---
 
-## 📝 License
+
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
