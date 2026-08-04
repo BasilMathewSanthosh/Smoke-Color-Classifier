@@ -1,4 +1,4 @@
-# 🔥 Smoke Color Detection & Chemical Threat Analysis System
+#  Smoke Color Detection & Chemical Threat Analysis System
 
 [![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)
 [![TensorFlow](https://img.shields.io/badge/TensorFlow-2.10%2B-orange.svg)](https://www.tensorflow.org/)
